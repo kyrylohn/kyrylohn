@@ -18,12 +18,13 @@ Most of my production work is under NDA. The public repos below are side project
 
 | Project | What it is | Stack |
 |---|---|---|
+| [homelab](https://github.com/kyrylohn/homelab) | Self-hosted infra: Docker stacks, reverse proxy with wildcard TLS, Zero Trust access, backups, CI | Docker Compose, Caddy, Cloudflare Tunnel + Access, WireGuard, restic |
 | [svitlo](https://github.com/kyrylohn/svitlo) | Live "is there power right now" page with outage schedule and statistics for my building | GitHub Pages, Cloudflare Workers, Home Assistant |
 | [fuel-tracker](https://github.com/kyrylohn/fuel-tracker) | Self-hosted car log PWA: fuel, costs, service reminders | Node.js, SQLite, Docker, zero dependencies |
 | [car-link-bio](https://github.com/kyrylohn/car-link-bio) | QR contact card for a parked car with live replies from the owner | Cloudflare Workers + KV, Telegram Bot API |
 | [CV website](https://github.com/kyrylohn/CV_DevOps_Kyrylo_Hnelenko) | My CV as a website, EN/UA, PDF export | HTML/CSS/JS, Cloudflare Workers |
 
-At home I run a small self-hosted homelab: Docker Compose services behind a reverse proxy and Cloudflare Tunnel,
+At home I run a small self-hosted [homelab](https://github.com/kyrylohn/homelab): Docker Compose services behind a reverse proxy and Cloudflare Tunnel,
 Home Assistant automations and nightly encrypted backups.
 
 ### Contact
