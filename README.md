@@ -1,0 +1,33 @@
+### Hi, I'm Kyrylo 👋
+
+**Senior DevOps Engineer** · Dnipro, Ukraine · open to remote work (UTC+2/+3)
+
+5 years in fintech, crypto and AI, owning infrastructure end-to-end as a sole or lead DevOps engineer.
+Built a high-availability hybrid infrastructure (VMware vSphere + AWS) for 25+ fintech microservices from scratch,
+prepared a financial platform for PCI DSS certification and designed infrastructure for a multi-model LLM platform.
+
+- **Cloud & virtualization:** AWS, Azure, GCP, VMware vSphere
+- **Containers & IaC:** Kubernetes, Docker, Helm, Terraform, Ansible
+- **CI/CD & GitOps:** GitLab CI/CD, Argo CD, Jenkins
+- **Security:** HashiCorp Vault, Teleport, OPA, Trivy, Snyk, Zero Trust, PCI DSS
+- **Observability:** Prometheus, Grafana, Loki, Alertmanager, ELK
+
+Most of my production work is under NDA. The public repos below are side projects I run myself.
+
+### Side projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [svitlo](https://github.com/kyrylohn/svitlo) | Live "is there power right now" page with outage schedule and statistics for my building | GitHub Pages, Cloudflare Workers, Home Assistant |
+| [fuel-tracker](https://github.com/kyrylohn/fuel-tracker) | Self-hosted car log PWA: fuel, costs, service reminders | Node.js, SQLite, Docker, zero dependencies |
+| [car-link-bio](https://github.com/kyrylohn/car-link-bio) | QR contact card for a parked car with live replies from the owner | Cloudflare Workers + KV, Telegram Bot API |
+| [CV website](https://github.com/kyrylohn/CV_DevOps_Kyrylo_Hnelenko) | My CV as a website, EN/UA, PDF export | HTML/CSS/JS, Cloudflare Workers |
+
+At home I run a Mac mini homelab: 16 Docker Compose stacks behind Caddy and Cloudflare Tunnel/Access,
+Home Assistant, Pi-hole, Vaultwarden, restic backups and MikroTik VLANs.
+
+### Contact
+
+[CV](https://kyrylohn.github.io/CV_DevOps_Kyrylo_Hnelenko/) ·
+[LinkedIn](https://www.linkedin.com/in/kyrylohn) ·
+[Telegram](https://t.me/kyrylo_hn)
