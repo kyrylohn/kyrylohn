@@ -14,10 +14,11 @@ prepared a financial platform for PCI DSS certification and designed infrastruct
 
 Most of my production work is under NDA. The public repos below are side projects I run myself.
 
-### Side projects
+### Projects
 
 | Project | What it is | Stack |
 |---|---|---|
+| [fintech-platform-case-study](https://github.com/kyrylohn/fintech-platform-case-study) | Production infra I built for a fintech/crypto company (NDA, sanitized): segmentation, audited access, Vault, CI/CD, DR | VMware vSphere, MikroTik, GitLab CI, Vault, PostgreSQL, Prometheus/Loki, AWS |
 | [homelab](https://github.com/kyrylohn/homelab) | Self-hosted infra: Docker stacks, reverse proxy with wildcard TLS, Zero Trust access, backups, CI | Docker Compose, Caddy, Cloudflare Tunnel + Access, WireGuard, restic |
 | [svitlo](https://github.com/kyrylohn/svitlo) | Live "is there power right now" page with outage schedule and statistics for my building | GitHub Pages, Cloudflare Workers, Home Assistant |
 | [fuel-tracker](https://github.com/kyrylohn/fuel-tracker) | Self-hosted car log PWA: fuel, costs, service reminders | Node.js, SQLite, Docker, zero dependencies |
