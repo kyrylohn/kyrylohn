@@ -12,7 +12,7 @@ prepared a financial platform for PCI DSS certification and designed infrastruct
 - **Security:** HashiCorp Vault, Teleport, OPA, Trivy, Snyk, Zero Trust, PCI DSS
 - **Observability:** Prometheus, Grafana, Loki, Alertmanager, ELK
 
-Most of my production work is under NDA. The public repos below are side projects I run myself.
+Most of my production work is under NDA. Below: a sanitized case study of one production platform, plus side projects I run myself.
 
 ### Projects
 
