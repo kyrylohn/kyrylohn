@@ -23,8 +23,8 @@ Most of my production work is under NDA. The public repos below are side project
 | [car-link-bio](https://github.com/kyrylohn/car-link-bio) | QR contact card for a parked car with live replies from the owner | Cloudflare Workers + KV, Telegram Bot API |
 | [CV website](https://github.com/kyrylohn/CV_DevOps_Kyrylo_Hnelenko) | My CV as a website, EN/UA, PDF export | HTML/CSS/JS, Cloudflare Workers |
 
-At home I run a Mac mini homelab: 16 Docker Compose stacks behind Caddy and Cloudflare Tunnel/Access,
-Home Assistant, Pi-hole, Vaultwarden, restic backups and MikroTik VLANs.
+At home I run a small self-hosted homelab: Docker Compose services behind a reverse proxy and Cloudflare Tunnel,
+Home Assistant automations and nightly encrypted backups.
 
 ### Contact
 
