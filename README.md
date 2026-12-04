@@ -20,6 +20,7 @@ Most of my production work is under NDA. Below: sanitized case studies of produc
 |---|---|---|
 | [fintech-platform-case-study](https://github.com/kyrylohn/fintech-platform-case-study) | Production infra I built for a fintech/crypto company (NDA, sanitized): segmentation, audited access, Vault, CI/CD, DR | VMware vSphere, MikroTik, GitLab CI, Vault, PostgreSQL, Prometheus/Loki, AWS |
 | [content-factory](https://github.com/kyrylohn/content-factory) | Automated network of 7+ Telegram channels (50K+ subscribers): n8n pipelines, LLM generation, admin bot, isolated bot devices | n8n, Python, LLM, Telegram Bot API, Docker, Cloudflare, GrapheneOS |
+| [office-devlab-case-study](https://github.com/kyrylohn/office-devlab-case-study) | Self-hosted office dev lab built from bare hardware: ESXi VMs per project, Kubernetes, team tools, blackout-proof power with Home Assistant | VMware ESXi, Kubernetes, GitLab CI/CD, Vault, MinIO, MikroTik, Home Assistant |
 | [homelab](https://github.com/kyrylohn/homelab) | Self-hosted infra: Docker stacks, reverse proxy with wildcard TLS, Zero Trust access, backups, CI | Docker Compose, Caddy, Cloudflare Tunnel + Access, WireGuard, restic |
 | [svitlo](https://github.com/kyrylohn/svitlo) | Live "is there power right now" page with outage schedule and statistics for my building | GitHub Pages, Cloudflare Workers, Home Assistant |
 | [fuel-tracker](https://github.com/kyrylohn/fuel-tracker) | Self-hosted car log PWA: fuel, costs, service reminders | Node.js, SQLite, Docker, zero dependencies |
